@@ -6,7 +6,7 @@ The documentation is written in English and is intended to be suitable for a Git
 
 ## Contents
 
-- [Overview](./overview.md)
+- [Overview](./script_overview.md)
 - [Architecture and runtime model](./architecture.md)
 - [Execution flow and file processing](./processing-flow.md)
 - [State, resume markers, and recovery](./state-and-recovery.md)
