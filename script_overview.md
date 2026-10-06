@@ -97,7 +97,7 @@ The script contains a set of commented-out environment-driven thread settings:
 The active code instead does:
 
 ```bash
-export CPU_THREADS="$(($(nproc --all) / 4 * 3))"
+export CPU_THREADS="$(($(nproc --all) * 3 / 4))"
 ```
 
 That means the script currently uses roughly 75% of available logical CPUs when invoking OCRmyPDF with `--jobs`. The repository README may mention a different default behavior, but the actual file as implemented is authoritative.
