@@ -8,9 +8,9 @@ Both current entry points scan a source directory recursively, preserve its rela
 
 - [Script overview](https://github.com/FaolanBig/big-batch-ocr/wiki/script_overview): supported entry points, requirements, and high-level behavior.
 - [Architecture and runtime model](https://github.com/FaolanBig/big-batch-ocr/wiki/architecture): components, runtime configuration, and differences between native and Docker execution.
-- [Execution flow and file processing](https://github.com/FaolanBig/big-batch-ocr/wiki/processing-flow): file discovery, copying, OCR, and output publication.
-- [State, resume markers, and recovery](https://github.com/FaolanBig/big-batch-ocr/wiki/state-and-recovery): marker format and skip/reprocess decisions.
-- [Operations, logs, and errors](https://github.com/FaolanBig/big-batch-ocr/wiki/operations-and-errors): progress, logs, cleanup, interruption, and exit statuses.
+- [Execution flow and file processing](https://github.com/FaolanBig/big-batch-ocr/wiki/processing_flow): file discovery, copying, OCR, and output publication.
+- [State, resume markers, and recovery](https://github.com/FaolanBig/big-batch-ocr/wiki/state_and_recovery): marker format and skip/reprocess decisions.
+- [Operations, logs, and errors](https://github.com/FaolanBig/big-batch-ocr/wiki/operations_and_errors): progress, logs, cleanup, interruption, and exit statuses.
 - [Run OCR in Docker](https://github.com/FaolanBig/big-batch-ocr/wiki/run_with_docker): published images, local builds, and container usage.
 
 ## Quick reference
